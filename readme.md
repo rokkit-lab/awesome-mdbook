@@ -35,6 +35,7 @@ A curated list of awesome addons for mdBook.
 These plugins add new content to an mdBook.
 
 - [mdbook-pagetoc](https://github.com/JorelAli/mdBook-pagetoc) - Adds a table of contents to individual book pages.
+- [mdbook-plandalf](https://github.com/plandalf/mdbook-plandalf) - Adds a buy button, checkout or countdown timer to a chapter, using a Plandalf account.
 
 
 <!-- END CONTENT -->
